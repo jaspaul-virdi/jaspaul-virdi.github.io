@@ -9,7 +9,7 @@ plugins:
 #-------------------------------
 # General Site Settings
 title: Jaspaul Virdi
-description: "Hi, I'm Jaspaul, a cybersecurity specialist adding data analytics. My portfolio shows the projects I'm building as I learn, with a focus on turning data into clear decisions. Please visit my Github & LinkedIn pages (or download my Resume) by using the links below!"
+description: "Hi, I'm Jaspaul, a cybersecurity specialist adding data analytics. My portfolio shows the projects I'm building as I learn, with a focus on turning data into clear decisions. Please visit my Github & LinkedIn pages (or download my CV) by using the links below!"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 
