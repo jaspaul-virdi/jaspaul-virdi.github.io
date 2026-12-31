@@ -23,7 +23,7 @@ avatar_image: /img/profile_picture_jv.JPG
 #-------------------------------
 # Contact links
 linkedln: "https://www.linkedin.com/in/jaspaul-virdi" # Add your linkedln handle 
-github: "https://github.com/jaspaul-virdi.github.io/"  # Add your github handle
+github: "jaspaul-virdi.github.io/"  # Add your github handle "https://github.com/jaspaul-virdi.github.io/"
 
 paginate: 6
 paginate_path: "/page/:num"
